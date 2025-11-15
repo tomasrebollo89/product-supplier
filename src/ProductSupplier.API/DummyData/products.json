@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "imageUrl": "https://images.example.com/headphones-1.jpg",
+    "description": "High-quality wireless headphones with ANC and 30h battery.",
+    "price": 79.99,
+    "rating": 4.5,
+    "specifications": "Battery: 30h, Bluetooth 5.0, ANC, Weight: 250g"
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Gaming Keyboard",
+    "imageUrl": "https://images.example.com/keyboard-2.jpg",
+    "description": "RGB mechanical keyboard with brown switches.",
+    "price": 120.50,
+    "rating": 4.8,
+    "specifications": "Switches: Brown, Layout: Full 104-key, Backlight: RGB"
+  },
+  {
+    "id": 3,
+    "name": "Portable Power Bank 20000mAh",
+    "imageUrl": "https://images.example.com/powerbank-3.jpg",
+    "description": "High-capacity power bank with fast charging.",
+    "price": 45.00,
+    "rating": 4.6,
+    "specifications": "Capacity: 20000mAh, Ports: 2x USB-A, 1x USB-C PD"
+  },
+  {
+    "id": 4,
+    "name": "4K Ultra HD Monitor 27-inch",
+    "imageUrl": "https://images.example.com/monitor-4.jpg",
+    "description": "27-inch monitor with stunning 4K resolution.",
+    "price": 349.99,
+    "rating": 4.7,
+    "specifications": "Resolution: 3840x2160, Refresh Rate: 60Hz, Panel: IPS"
+  },
+  {
+    "id": 5,
+    "name": "Smart Fitness Watch",
+    "imageUrl": "https://images.example.com/watch-5.jpg",
+    "description": "Tracks heart rate, steps, and sleep.",
+    "price": 99.95,
+    "rating": 4.2,
+    "specifications": "Waterproof: 5ATM, Sensors: HR, GPS, Battery: 7 days"
+  },
+  {
+    "id": 6,
+    "name": "USB-C to HDMI Adapter",
+    "imageUrl": "https://images.example.com/adapter-6.jpg",
+    "description": "Connects USB-C devices to HDMI displays.",
+    "price": 19.99,
+    "rating": 4.0,
+    "specifications": "Max Resolution: 4K@60Hz, Port: USB-C male, HDMI female"
+  },
+  {
+    "id": 7,
+    "name": "External SSD 1TB",
+    "imageUrl": "https://images.example.com/ssd-7.jpg",
+    "description": "Fast and portable solid-state drive.",
+    "price": 85.99,
+    "rating": 4.9,
+    "specifications": "Capacity: 1TB, Interface: USB 3.1 Gen 2, Speed: 550 MB/s"
+  },
+  {
+    "id": 8,
+    "name": "Wi-Fi 6 Mesh System",
+    "imageUrl": "https://images.example.com/wifi-8.jpg",
+    "description": "Whole-home Wi-Fi coverage with mesh technology.",
+    "price": 199.00,
+    "rating": 4.5,
+    "specifications": "Standard: 802.11ax (Wi-Fi 6), Coverage: 5000 sq ft, Units: 3-pack"
+  },
+  {
+    "id": 9,
+    "name": "Webcam 1080p with Mic",
+    "imageUrl": "https://images.example.com/webcam-9.jpg",
+    "description": "Full HD webcam for video conferencing.",
+    "price": 55.49,
+    "rating": 4.3,
+    "specifications": "Resolution: 1080p@30fps, Focus: Autofocus, Mic: Built-in stereo"
+  },
+  {
+    "id": 10,
+    "name": "Laptop Cooling Pad",
+    "imageUrl": "https://images.example.com/coolingpad-10.jpg",
+    "description": "Keeps laptops cool during heavy use.",
+    "price": 29.99,
+    "rating": 4.1,
+    "specifications": "Fans: 3x silent, Compatibility: Up to 17 inches"
+  },
+  {
+    "id": 11,
+    "name": "Ergonomic Vertical Mouse",
+    "imageUrl": "https://images.example.com/mouse-11.jpg",
+    "description": "Reduces wrist strain with a vertical design.",
+    "price": 35.75,
+    "rating": 4.4,
+    "specifications": "Type: Optical, Connectivity: Wireless, DPI: 1600"
+  },
+  {
+    "id": 12,
+    "name": "Noise Cancelling Earbuds",
+    "imageUrl": "https://images.example.com/earbuds-12.jpg",
+    "description": "Compact earbuds with great sound and ANC.",
+    "price": 149.99,
+    "rating": 4.7,
+    "specifications": "Battery: 6h (ANC on), Case: Wireless Charging, Water Resistance: IPX4"
+  },
+  {
+    "id": 13,
+    "name": "Smart Home Hub",
+    "imageUrl": "https://images.example.com/smarthub-13.jpg",
+    "description": "Controls all smart devices in the home.",
+    "price": 79.00,
+    "rating": 4.5,
+    "specifications": "Connectivity: Wi-Fi, Zigbee, Z-Wave, Voice: Alexa/Google"
+  },
+  {
+    "id": 14,
+    "name": "Adjustable Standing Desk",
+    "imageUrl": "https://images.example.com/desk-14.jpg",
+    "description": "Electric standing desk with memory presets.",
+    "price": 399.99,
+    "rating": 4.9,
+    "specifications": "Adjustment: Electric, Height Range: 28-48 inches, Material: Oak top"
+  },
+  {
+    "id": 15,
+    "name": "Portable Mini Projector",
+    "imageUrl": "https://images.example.com/projector-15.jpg",
+    "description": "Pocket-sized projector for movies anywhere.",
+    "price": 189.50,
+    "rating": 4.0,
+    "specifications": "Brightness: 100 ANSI Lumens, Resolution: 720p, Battery: 2h"
+  },
+  {
+    "id": 16,
+    "name": "Solar Panel Phone Charger",
+    "imageUrl": "https://images.example.com/solar-16.jpg",
+    "description": "Eco-friendly charger for outdoor use.",
+    "price": 65.90,
+    "rating": 4.2,
+    "specifications": "Capacity: 10000mAh, Output: 5V/2A, Panel: Monocrystalline"
+  },
+  {
+    "id": 17,
+    "name": "LED Smart Light Bulbs (4-pack)",
+    "imageUrl": "https://images.example.com/lights-17.jpg",
+    "description": "Dimmable smart bulbs with color control.",
+    "price": 49.99,
+    "rating": 4.6,
+    "specifications": "Color: RGBW, Connectivity: Wi-Fi, Base: E26/E27"
+  },
+  {
+    "id": 18,
+    "name": "Voice Activated Assistant Speaker",
+    "imageUrl": "https://images.example.com/speaker-18.jpg",
+    "description": "Smart speaker with premium audio quality.",
+    "price": 129.00,
+    "rating": 4.7,
+    "specifications": "Microphones: Far-field array, Audio: 360-degree, Connectivity: Bluetooth/Wi-Fi"
+  },
+  {
+    "id": 19,
+    "name": "VR Headset (Entry Level)",
+    "imageUrl": "https://images.example.com/vr-19.jpg",
+    "description": "Standalone virtual reality gaming system.",
+    "price": 299.00,
+    "rating": 4.4,
+    "specifications": "Display: OLED, Storage: 64GB, Tracking: Inside-out"
+  },
+  {
+    "id": 20,
+    "name": "Portable Bluetooth Speaker",
+    "imageUrl": "https://images.example.com/portablespeaker-20.jpg",
+    "description": "Waterproof speaker with powerful sound.",
+    "price": 89.99,
+    "rating": 4.8,
+    "specifications": "Battery: 12h, Waterproof: IPX7, Power: 20W"
+  }
+]
